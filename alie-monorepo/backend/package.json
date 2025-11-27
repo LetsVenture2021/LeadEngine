@@ -1,0 +1,20 @@
+{
+  "name": "alie-backend",
+  "version": "1.0.0",
+  "description": "A.L.I.E backend services",
+  "main": "server.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "node server.js",
+    "worker": "node queueWorker.js",
+    "ws": "node ws.js"
+  },
+  "dependencies": {
+    "aws-sdk": "^2.1493.0",
+    "express": "^4.19.2",
+    "kafkajs": "^2.2.4",
+    "mongoose": "^7.6.10",
+    "node-cron": "^3.0.3",
+    "ws": "^8.17.1"
+  }
+}
